@@ -119,7 +119,7 @@ const App: React.FC = () => {
       <audio 
         ref={audioRef} 
         loop 
-        src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" 
+        src="/our-song.mp3" 
       />
 
       {/* UI Layers */}
